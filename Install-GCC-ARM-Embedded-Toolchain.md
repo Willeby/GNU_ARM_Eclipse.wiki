@@ -1,4 +1,4 @@
-Download pre-built GNU toolchain for ARM COrtex-M processors:   
+Download pre-built GNU toolchain for ARM Cortex-M processors:   
 [GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)  
   
 **Do not change the recommended install path!**  
