@@ -2,3 +2,4 @@
 
 * [Install GCC ARM Embedded Toolchain](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-GCC-ARM-Embedded-Toolchain)
 * [Install GNU ARM Plugin in Eclipse](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-GNU-ARM-Plugin-for-Eclipse)
+* [Install Windows Build Tools](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-Windows-Build-Tools)
