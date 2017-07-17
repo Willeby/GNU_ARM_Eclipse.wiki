@@ -6,3 +6,4 @@
 * [Install Windows Build Tools](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-Windows-Build-Tools)
 * [Install OpenOCD Debugger](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-OpenOCD-Debugger)
 * [Install ST-LINK Probe](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-ST-LINK-Probe-from-ST)
+* [Create an new Project](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Create-a-project-for-the-Nucleo-Board)
