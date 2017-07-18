@@ -11,4 +11,4 @@ The following steps are necessary to create an eclipse project which runs on a S
   * Toolchain name: `GNU Tools for ARM Embedded Processors (arm-none-eabi-gcc)`
   * Toolchain path: `C:/Program Files (x86)/GNU Tools ARM Embedded/6 2017-q2-update/bin`
   * Click on `Finish`
-* The generated base project is compilable but needs to be adapted to the ST specific requirements.
+* The generated project is a good starting point but still needs to be adapted to the STM specific requirements.
