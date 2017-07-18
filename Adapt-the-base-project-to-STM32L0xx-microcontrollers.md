@@ -21,4 +21,6 @@ The previously generated ARM Cortex-M0+ project needs to be adapted to the STM32
 * Uncomment the `#define STM32L053xx` in the file `stm32l0xx.h` in `system/include/cmsis` on line `92`.  
 (This could also be done with a C Compiler Preprocessor Symbol)  
 * The link-editor file `mem.ld` in `/ldscripts` must be changed from   
-`  FLASH (rx) : ORIGIN = 0x00000000, LENGTH = 64K` to `  FLASH (rx) : ORIGIN = 0x08000000, LENGTH = 64K`
+`  FLASH (rx) : ORIGIN = 0x00000000, LENGTH = 64K` to `  FLASH (rx) : ORIGIN = 0x08000000, LENGTH = 64K`  
+  
+* The project can be compiled with `Project/Build All`
