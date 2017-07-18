@@ -9,4 +9,4 @@ Build a complete development toolchain for an STM32L053 Nucleo-64 board:
 * [Install OpenOCD Debugger](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-OpenOCD-Debugger)
 * [Install ST-LINK Probe](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Install-ST-LINK-Probe-from-ST)
 * [Create an new Project](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Create-a-project-for-the-Nucleo-Board)
-* [Adapt the Project to STM32L0xx Controllers](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Adapt-the-base-project-to-STM32L0xx-microcontrollers)an new Project](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Create-a-project-for-the-Nucleo-Board)
+* [Adapt the Project to STM32L0xx Controllers](https://github.com/Willeby/GNU_ARM_Eclipse/wiki/Adapt-the-base-project-to-STM32L0xx-microcontrollers)
