@@ -16,4 +16,5 @@ The previously generated ARM Cortex-M0+ project needs to be adapted to the STM32
     * **IMPORTANT** Rename `startup_stm32l053xx.s` to `startup_stm32l053xx.S` with a capital `S`
 * Add **HAL Drivers** 
   * Drag all files from `STM32Cube_FW_L0_V1.7.0\Drivers\STM32L0xx_HAL_Driver\Src` to `/system/src/stm32l0xx` in eclipse and select `Copy Files`
-  * Drag all files from `STM32Cube_FW_L0_V1.7.0\Drivers\STM32L0xx_HAL_Driver\Inc` to `/system/include/stm32l0xx` in eclipse and select `Copy Files and Folders`
+  * Drag all files from `STM32Cube_FW_L0_V1.7.0\Drivers\STM32L0xx_HAL_Driver\Inc` to `/system/include/stm32l0xx` in eclipse and select `Copy Files and Folders`  
+* Define the symbol `STM32L053XX` in `Project/Properties/C/C++ Build/Setttings/Tool Settings/Cross ARM C Compiler/ Preprocessor`
